@@ -1,0 +1,22 @@
+# Data and local session files
+*.pcap
+*.pcapng
+*.h5
+*.hdf5
+*WorkingHours*.csv
+/data/raw/
+/raw_data/
+*.zip
+# Cache, environments, local secrets
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# Generated model binaries
+*.pkl
+*.joblib
+*.model
+# Manuscript will be handled separately; allow figures/ PDF charts
+paper/*.pdf

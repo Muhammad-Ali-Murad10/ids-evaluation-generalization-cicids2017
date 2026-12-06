@@ -1,0 +1,14 @@
+{
+  "protocol": "random_split",
+  "roc_auc": 0.9999303505198452,
+  "average_precision": 0.9996802705968023,
+  "n_train": 2276208,
+  "n_test": 554535,
+  "n_train_attack": 455025,
+  "n_test_attack": 102621,
+  "test_attack_prevalence": 0.18505775108875003,
+  "n_features": 78,
+  "rounds": 50,
+  "runtime_seconds": 24.53,
+  "model": "LightGBM binary CPU with train-only median imputation"
+}

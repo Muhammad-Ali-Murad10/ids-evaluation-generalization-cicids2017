@@ -1,0 +1,25 @@
+{
+  "protocol": "cross_day",
+  "roc_auc": 0.5169640767618039,
+  "average_precision": 0.5944503109339443,
+  "n_train": 1668530,
+  "n_test": 1092754,
+  "n_train_attack": 266507,
+  "n_test_attack": 291139,
+  "test_attack_prevalence": 0.26642684446819687,
+  "n_features": 78,
+  "rounds": 50,
+  "runtime_seconds": 18.39,
+  "model": "LightGBM binary CPU with train-only median imputation",
+  "train_days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday"
+  ],
+  "test_days": [
+    "Thursday",
+    "Friday"
+  ],
+  "identical_test_rows_removed": 69459,
+  "interpretation": "composite day + attack-family distribution shift, not isolated temporal drift"
+}

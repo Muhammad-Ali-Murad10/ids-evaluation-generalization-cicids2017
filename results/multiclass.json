@@ -1,0 +1,30 @@
+{
+  "protocol": "multiclass",
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack � Brute Force",
+    "Web Attack � XSS"
+  ],
+  "num_class": 12,
+  "n_train": 2259937,
+  "n_test": 570738,
+  "removed_classes": [
+    "Heartbleed",
+    "Infiltration",
+    "Web Attack � Sql Injection"
+  ],
+  "accuracy": 0.9335386814965886,
+  "macro_f1": 0.42602443148336483,
+  "weighted_f1": 0.9430013060071414,
+  "rounds": 50,
+  "runtime_seconds": 141.07
+}
